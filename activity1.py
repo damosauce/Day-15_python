@@ -1,11 +1,21 @@
-with open("demo.txt", "w") as file:
-    file.write("Dogs show many signs of their mood with their tails!")
-file.close()
+from tkinter import *
 
-with open("demo.txt", "r") as file:
-    data=file.readlines()
-    print("words in file:")
-    for line in data:
-        word=line.split()
-        print(word)
-file.close()
+window=Tk()
+window.title("Tkinter simple window")
+window.geometry('300x300')
+
+Greeting=Label(text="Hello, user!", fg="black",bg="white")
+button=Button(text="Click Me", bg="black", fg="white")
+entry=Entry(fg="yellow", bg="blue", width=50)
+Greeting.pack()
+button.pack()
+entry.pack()
+
+frame=Frame(master=window, relief=RAISED, borderwidth=5)
+frame.pack()
+label=Label(master=frame, text="Simple frame")
+label.pack()
+
+textbox=Text(fg="green", bg="yellow")
+textbox.pack()
+window.mainloop()
